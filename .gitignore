@@ -1,0 +1,13 @@
+# Hasil build macOS / Linux
+main
+output
+bioskop
+*.out
+*.dSYM/
+
+# Hasil build Windows (untuk teman satu tim)
+*.exe
+
+# Folder editor / IDE
+.vscode/
+.DS_Store
