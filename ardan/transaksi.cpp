@@ -12,11 +12,11 @@ int main() {
     cout << "+========================================+" << endl;
     cout << "               DAFTAR FILM                " << endl;
     cout << "+========================================+" << endl;
-    cout <<"1. "<<daftarFilm["F01"].judul << endl;
-    cout <<"2. "<<daftarFilm["F02"].judul << endl;
-    cout <<"3. "<<daftarFilm["F03"].judul << endl;
-    cout <<"4. "<<daftarFilm["F04"].judul << endl;
-    cout <<"5. "<<daftarFilm["F05"].judul << endl;
+    cout <<"1. "<<daftarFilm["F01"].judul <<"\t - Rp 20.000"<< endl;
+    cout <<"2. "<<daftarFilm["F02"].judul <<"\t\t - Rp 20.000"<< endl;
+    cout <<"3. "<<daftarFilm["F03"].judul <<"\t - Rp 20.000"<< endl;
+    cout <<"4. "<<daftarFilm["F04"].judul <<"\t\t - Rp 20.000"<< endl;
+    cout <<"5. "<<daftarFilm["F05"].judul <<"\t - Rp 20.000"<< endl;
     cout << "+========================================+" << endl;
     cout <<"pilih film = ";
     string film;
@@ -32,7 +32,5 @@ int main() {
     cout << "+========================================+" << endl;
     cout << "             PILIHAN KURSI              " << endl;
     cout << "+========================================+" << endl;
-    
-
-    a
+   c 
 }
