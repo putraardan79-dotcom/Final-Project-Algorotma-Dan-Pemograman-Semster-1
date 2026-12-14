@@ -19,7 +19,7 @@ int main() {
     cout <<"5. "<<daftarFilm["F05"].judul <<"\t - Rp 20.000"<< endl;
     cout << "+========================================+" << endl;
     cout <<"pilih film = ";
-    string film;
+    string film;k
     cin >> film;
 
     //MASUKKAN JUMLAH TIKET
